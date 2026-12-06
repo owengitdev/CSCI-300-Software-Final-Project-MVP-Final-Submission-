@@ -33,3 +33,67 @@ h1, h2, h3 {
     letter-spacing: -0.02em;
 
 }
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button, a {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button, a {
+  cursor: pointer;
+}
+
+.container {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.nav,
+.nav-links,
+.hero-actions,
+.stats,
+.card-row,
+.cta-row {
+  display: flex;
+  align-items: center;
+}
+
+.nav {
+  min-height: 72px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  color: var(--ink);
+  font-size: 1.15rem;
+  font-weight: 850;
+  text-decoration: none;
+}
+
+.nav-links {
+  gap: 28px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.92rem;
+}

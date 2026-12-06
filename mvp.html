@@ -19,7 +19,7 @@
                 --background-color: #f8f9fa;
 
             }
-        </style>
+        
         body {
             margin: 0;
             min-height: 100vh;
@@ -33,9 +33,18 @@
             border: none;
             padding: 10px 20px;
             border-radius: 5px;
-
         }
 
+        .app { min-height: 150vh; display: grid; grid-template-columns: 240px 1fr; }
+
+        .sidebar {
+        background: #fff;
+        border-right: 1px solid var(--line);
+        padding: 28px 20px;
+        display: flex;
+        flex-direction: column;
+        }
+        
         </style>
         <h2>Task List</h2>
         <div class="grid" id="taskList">
@@ -55,7 +64,8 @@
             <p class="task-description">This is the description for MVP Task 3.</p>
             
           </div>
-
+            <div class="toast" id="toast"> Task created successfully
+            </div>
           <body>
             <h2 class="task-title">MVP Task 3</h2>
 
