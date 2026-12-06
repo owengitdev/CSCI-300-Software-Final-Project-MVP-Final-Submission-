@@ -11,80 +11,32 @@
     </header>
     <main>
       <section class="container">
-        <style>
-
-            :root {
-                --primary-color: #007bff;
-                --secondary-color: #6c757d;
-                --background-color: #f8f9fa;
-
-            }
-        
-        body {
-            margin: 0;
-            min-height: 100vh;
-            font-family: Arial, sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-            color: var(--secondary-color);
-            background-color: var(--background-color);
-        }
-        button {
-            background-color: var(--primary-color);
-            color: #fff;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 5px;
-        }
-
-        .app { min-height: 150vh; display: grid; grid-template-columns: 240px 1fr; }
-
-        .sidebar {
-        background: #fff;
-        border-right: 1px solid var(--line);
-        padding: 28px 20px;
-        display: flex;
-        flex-direction: column;
-        }
-        
-        </style>
-        <h2>Task List</h2>
-        <div class="grid" id="taskList">
-          <!-- Tasks will be dynamically inserted here -->
-
-          <h1 class="no-tasks">IT Tasks</h1>
-
-          <h2 class="task-title">MVP Task 1</h2>
-
-          <p class="task-description">This is the description for MVP Task 1.</p>
-
-          <h2 class="task-title">MVP Task 2</h2>
-
-          <p class="task-description">This is the description for MVP Task 2.</p> 
-          <div = "task-item">
-            <h2 class="task-title">MVP Task 3</h2>
-            <p class="task-description">This is the description for MVP Task 3.</p>
-            
-          </div>
-            <div class="toast" id="toast"> Task created successfully
-            </div>
-          <body>
-            <h2 class="task-title">MVP Task 3</h2>
-
-            <p class="task-description">This is the description for MVP Task 3.</p>
+    
 
             <div class="app">
               <aside class="sidebar">
               <div class="brand"><div class="logo">F</div><span>FlowSpace</span></div>
             <nav class="nav">
             <button class="active"><span>▦</span><span>Overview</span></button>
+
+
             <button><span>✓</span><span>My tasks</span></button>
+
             <button><span>◷</span><span>Timeline</span></button>
+
             <button><span>◉</span><span>Team</span></button>
+
             <button><span>⚙</span><span>Settings</span></button>
             </nav>
+
+
             <div class="sidebar-footer">
             <div class="profile">
             <div class="avatar">AM</div>
+
+
             <div><strong>Alex Morgan</strong><small>alex@flow.com</small></div>
+
             </div>
             </div>
             </aside>
@@ -103,12 +55,6 @@
                 document.getElementById('closeModal').addEventListener('click', () => modal.close());
                 
                 document.getElementById('cancelModal').addEventListener('click', () => modal.close());
-              
-
-            
-
-
-
           </script>
           </body>
         </div>
