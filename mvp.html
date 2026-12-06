@@ -33,7 +33,7 @@
             border: none;
             padding: 10px 20px;
             border-radius: 5px;
-            
+
         }
 
         </style>
@@ -60,6 +60,27 @@
             <h2 class="task-title">MVP Task 3</h2>
 
             <p class="task-description">This is the description for MVP Task 3.</p>
+            <script>
+                const modal = document.getElementById("myModal");
+                const btn = document.getElementById("myBtn");
+                const span = document.getElementsByClassName("close")[0];
+                const taskList = document.getElementById("taskList");
+                const noTaskMessage = document.querySelector(".no-tasks");
+
+
+                document.getElementById('openModal').addEventListener('click', () => modal.showModal());
+
+                document.getElementById('closeModal').addEventListener('click', () => modal.close());
+                
+                document.getElementById('cancelModal').addEventListener('click', () => modal.close());
+
+
+            
+
+
+
+          </script>
+          </body>
         </div>
       </section>
     </main>
