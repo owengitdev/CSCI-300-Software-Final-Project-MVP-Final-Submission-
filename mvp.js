@@ -58,9 +58,34 @@ form.addEventListener('submit', event => {
     const card = document.createElement('article');
     card.className = 'card' + (status === 'done' ? ' done' : '');
     card.dataset.status = status;
-    card.innerHTML = `
-        <h3>${name}</h3>
-        <p>${description}</p>
-        <span class="label ${category}">${labels[category]}</span>
-        <button class="delete-task">Delete</button>
-    `;
+    card.innerHTML = `<span class="tag ${category}">${labels[category]}</span><h3></h3><div class="card-meta"><span>${status === 'done' ? '✓ Just now' : '○ Just added'}</span><span class="mini-avatar">AM</span></div>`;
+      card.querySelector('h3').textContent = name;
+
+      const column = document.querySelector(`.column[data-status="${status}"]`);
+      column.insertBefore(card, column.querySelector('.add-task'));
+      form.reset();
+      modal.close();
+      updateCounts();
+      showToast('Task created successfully');
+    }); 
+
+    document.getElementById('searchBtn').addEventListener('click', () => {
+        const query = prompt('Search tasks');
+      if (!query) return;
+      let matches = 0;
+        document.querySelectorAll('.card h3').forEach(title => {
+            const match = title.textContent.toLowerCase().includes(query.toLowerCase());
+            title.closest('.card').style.display = match ? '2px solid #7c63ce' : 'none';
+            if (match) matches++;
+        });
+        showToast(`${matches} matching task${matches === 1 ? '' : 's'} found`);
+    });
+
+    document.querySelectorAll('.nav button').forEach(button => {
+        button.addEventListener('click', () => {
+            document.querySelectorAll('.nav button').forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            if (button.classList.contains('active')) return; 
+            showToast(`${button.textContent.trim()} selected`);
+        });
+    });
