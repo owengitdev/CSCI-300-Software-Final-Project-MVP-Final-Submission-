@@ -28,6 +28,17 @@
 
             <button><span>⚙</span><span>Settings</span></button>
             </nav>
+              <div class="summary">
+            <div class="stat"><div class="stat-label">Total tasks</div>
+            
+            <div class="stat-row"><span class="stat-value" id="totalTasks">8</span>
+              
+            <span class="trend">+12%</span></div></div>
+          
+            <div class="stat"><div class="stat-label">In progress</div><div class="stat-row"><span class="stat-value" id="progressTasks">3</span><span class="trend">Active</span></div></div>
+          <div class="stat"><div class="stat-label">Completed</div><div class="stat-row"><span class="stat-value" id="doneTasks">2</span><span class="trend">+8%</span></div></div>
+          <div class="stat"><div class="stat-label">Team members</div><div class="stat-row"><span class="stat-value">6</span><span class="trend">Online</span></div></div>
+        </div>
 
 
             <div class="sidebar-footer">
@@ -42,20 +53,7 @@
             </aside>
             </div>
 
-            <script>
-                const modal = document.getElementById("myModal");
-                const btn = document.getElementById("myBtn");
-                const span = document.getElementsByClassName("close")[0];
-                const taskList = document.getElementById("taskList");
-                const noTaskMessage = document.querySelector(".no-tasks");
-
-
-                document.getElementById('openModal').addEventListener('click', () => modal.showModal());
-
-                document.getElementById('closeModal').addEventListener('click', () => modal.close());
-                
-                document.getElementById('cancelModal').addEventListener('click', () => modal.close());
-          </script>
+           
           </body>
         </div>
       </section>
