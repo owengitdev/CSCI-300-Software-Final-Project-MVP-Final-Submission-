@@ -45,4 +45,22 @@ function updateCounts(){
 }
 
 
-form.addEventListener
+form.addEventListener('submit', event => {
+    event.preventDefault();
+    const name = document.getElementById('taskName').value.trim();
+    const description = document.getElementById('taskDescription').value.trim();
+    const status = document.getElementById('taskStatus').value;
+    const category = document.getElementById('taskCategory').value;
+    if (!name) return;
+
+    const labels = { design:'DESIGN', dev:'DEVELOPMENT', marketing:'MARKETING', research:'RESEARCH' };
+
+    const card = document.createElement('article');
+    card.className = 'card' + (status === 'done' ? ' done' : '');
+    card.dataset.status = status;
+    card.innerHTML = `
+        <h3>${name}</h3>
+        <p>${description}</p>
+        <span class="label ${category}">${labels[category]}</span>
+        <button class="delete-task">Delete</button>
+    `;
